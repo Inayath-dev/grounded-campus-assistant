@@ -1,0 +1,9 @@
+The computer laboratory is open from 10 AM to 4 PM on weekdays.
+
+Students must carry their student ID to enter the computer laboratory.
+
+Installing software on laboratory computers requires permission from the lab instructor.
+
+Students must report faulty laboratory equipment to the lab instructor.
+
+Laboratory computers must be shut down before students leave.

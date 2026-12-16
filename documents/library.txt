@@ -1,0 +1,9 @@
+The library is open from 9 AM to 5 PM, Monday to Friday.
+
+Students may borrow up to three library books at a time. The loan period is 14 days.
+
+The overdue library fine is Rs. 2 per book per day.
+
+A valid student ID card is required to borrow library books.
+
+Food and drinks are not allowed inside the library.
